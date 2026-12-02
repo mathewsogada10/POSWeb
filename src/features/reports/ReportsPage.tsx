@@ -329,6 +329,14 @@ export default function ReportsPage() {
             <div className="card-heading">
               <div>
                 <h2>Stock value at {to}</h2>
+                {valid && s && (
+                  <p>
+                    Total inventory value:{" "}
+                    <strong>
+                      {money(s.inventoryValue, settings.currency)}
+                    </strong>
+                  </p>
+                )}
                 <p>
                   Quantities and cost from posted movements through the selected
                   period end.
